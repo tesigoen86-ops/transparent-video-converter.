@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101827"><title>Transparent Video Converter</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="wrap">
+  <header><div class="logo">TV</div><div><h1>Transparent Video</h1><p>CONVERTIDOR DE FONDOS · WEBM ALFA</p></div></header>
+  <section class="hero">
+    <span class="tag">HERRAMIENTA INDEPENDIENTE</span>
+    <h2>Quita el fondo.<br><em>Conserva tu chat.</em></h2>
+    <p class="intro">Sube un MP4, selecciona el color del fondo exterior y conviértelo a WebM con transparencia para superponerlo en otro vídeo.</p>
+    <form id="form">
+      <label class="upload" for="video"><span class="uploadIcon">＋</span><strong id="fileName">Seleccionar vídeo MP4</strong><small>Máximo 200 MB</small><input id="video" name="video" type="file" accept="video/mp4,.mp4" required></label>
+      <div class="settings">
+        <h3>Configuración</h3>
+        <label class="field">Color del fondo que quieres quitar
+          <div class="colorRow"><input id="color" name="color" type="color" value="#333333"><code id="hex">#333333</code></div>
+        </label>
+        <label class="field">Intensidad de eliminación <output id="amount">12%</output>
+          <input id="similarity" name="similarity" type="range" min="1" max="45" value="12">
+          <small>Empieza en 12%. Súbelo si quedan bordes del fondo; bájalo si desaparecen partes del chat.</small>
+        </label>
+        <div class="preserve"><span>✓</span><div><b>Conservar el panel negro</b><small>El proceso elimina el color elegido, no el panel negro.</small></div></div>
+      </div>
+      <button id="submit" type="submit">CONVERTIR A WEBM <span>→</span></button>
+      <p id="status" role="status"></p>
+    </form>
+  </section>
+  <footer>Procesamiento en el servidor · No requiere instalar una app</footer>
+</main>
+<script src="app.js"></script>
+</body></html>
